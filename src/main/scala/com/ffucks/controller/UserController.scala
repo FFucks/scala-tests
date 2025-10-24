@@ -3,9 +3,10 @@ package com.ffucks.controller
 import com.ffucks.entity.User
 import com.ffucks.service.UserService
 import org.springframework.web.bind.annotation.{GetMapping, PostMapping, RequestBody, RequestMapping, RestController}
+import scala.jdk.CollectionConverters._
 
 @RestController
-@RequestMapping(Array("/api/user"))
+@RequestMapping("/api/user")
 class UserController(val userService: UserService):
 
     @GetMapping
